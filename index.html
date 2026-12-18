@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алина — Начинающий веб-дизайнер | Минск</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Marck+Script&family=Special+Elite&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="scroll-progress"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- НАВИГАЦИЯ -->
+    <nav class="navbar" id="main-nav">
+        <a href="#home" class="logo">
+            <span class="logo-icon">A</span>
+            <span class="logo-text">lina.</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primaryNavigation">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="primaryNavigation">
+            <li><a href="#home" class="active">Главная</a></li>
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#achievements">Достижения</a></li>
+            <li><a href="#work">Игры</a></li>
+            <li><a href="#contact">Заявка</a></li>
+        </ul>
+        <div class="nav-right">
+            <div class="location-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                </svg>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 01. HERO (100% ЭКРАНА) -->
+    <section class="hero screen-section" id="home">
+        <div class="section-shell">
+            <div class="top-status-wrapper fade-in">
+            </div>
+
+            <div class="hero-container">
+                <div class="hero-left">
+                    <h1 class="hero-title italic-title fade-in" style="animation-delay: 0.2s;">
+                        <span class="title-line-1">
+                             <span class="shimmer-text"> Привет, я Алина начинающий веб-дизайнер</span> 
+                        </span>
+                    </h1>
+
+                    <div class="skills-row fade-in" style="animation-delay: 0.3s; margin-top: 0; margin-bottom: 20px;">
+                    </div>
+
+                    <div class="hero-cta fade-in" style="animation-delay: 0.4s;">
+                        <a href="#contact" class="btn btn-primary">
+                            Оставить заявку
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                        <a href="#work" class="btn btn-secondary">
+                            Мои работы
+                        </a>
+                        <div class="social-icons">
+                            <a href="https://t.me/Alinkktix" target="_blank" rel="noopener" class="social-btn" title="Telegram">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 2L11 13"/>
+                                    <path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+                                </svg>
+                            </a>
+                            <a href="https://vk.com/a.drozdova4" target="_blank" rel="noopener" class="social-btn" title="ВКонтакте">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.575 2.389 7.068 2.389z"/>
+                                </svg>
+                            </a>
+                            <a href="https://instagram.com/alinkktix_" target="_blank" rel="noopener" class="social-btn" title="Instagram">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="skills-row fade-in" style="animation-delay: 0.5s; margin-bottom: 0;">
+
+                        
+                    </div>
+                </div>
+
+                <div class="hero-right fade-in" style="animation-delay: 0.3s;">
+                    <div class="right-content-wrapper">
+                        <div class="image-wrapper">
+                            <div class="photo-glow aurora-glow"></div>
+
+                            <div class="photo-container">
+                                <img src="alina.jpg" alt="Алина">
+                                <div class="photo-pink-overlay"></div>
+                            </div>
+
+                            <div class="float-card card-top">
+                                <div class="card-icon star">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                    </svg>
+                                </div>
+                                <div class="card-content">
+                                    <span class="card-value">5+</span>
+                                    <span class="card-label">Учебных проектов</span>
+                                </div>
+                            </div>
+
+                            <div class="float-card card-middle">
+                                <div class="card-icon heart">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                    </svg>
+                                </div>
+                                <div class="card-content">
+                                    <span class="card-value" style="font-size: 0.95rem;">Креатив</span>
+                                    <span class="card-label">и любовь к деталям</span>
+                                </div>
+                            </div>
+
+                            <div class="float-card card-bottom">
+                                <div class="card-icon briefcase">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                                    </svg>
+                                </div>
+                                <div class="card-content">
+                                    <span class="card-value">3 курс</span>
+                                    <span class="card-label">Университет</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 02. ОБО МНЕ (100% ЭКРАНА · РЕДАКЦИОННЫЙ BENTO) -->
+    <section class="about-section screen-section" id="about">
+        <div class="about-container section-shell">
+            <div class="about-top">
+                <div class="about-heading-col">
+                    <h2 class="about-title">Обо мне</h2>
+                </div>
+                <div class="about-manifesto-col">
+                    <p class="about-lead">
+                        Привет! Я Алина — начинающий веб-дизайнер и фронтенд-разработчик из Минска,
+                        студентка 3 курса. Собираю интерфейсы, где визуальный характер дружит со здравым
+                        смыслом, воздухом в сетке и аккуратной вёрсткой.
+                    </p>
+                    <div class="about-tags">
+                        <span>UI / Landing Design</span>
+                        <span>Responsive HTML &amp; CSS</span>
+                        <span>Interactive JS</span>
+                        <span>EcoPoint &amp; Mini-games</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-bento">
+                <article class="about-feature-card">
+                    <div>
+                        <h3>Не «просто красиво», а понятно и целостно</h3>
+                    </div>
+                    <p>
+                        Продумываю ритм экранов, иерархию заголовков и акценты так, чтобы взгляд не терялся,
+                        а у сайта появлялось своё настроение — от спокойного минимализма до выразительной журнальной подачи.
+                    </p>
+                    <div class="about-feature-footer">
+                        <span>Типографика · Композиция · Детали</span>
+                        <a href="#contact">Обсудить идею ↗</a>
+                    </div>
+                </article>
+
+                <div class="about-side-stack">
+                    <article class="about-mini-card">
+                        <h4>Понимаю, как макет оживает в браузере</h4>
+                        <p>Верстаю с учётом адаптивности под разные экраны, работаю с сетками, состояниями и живым интерактивом на JS.</p>
+                    </article>
+
+                    <article class="about-mini-card is-accent">
+                        <h4>Бережно к идее, правкам и срокам</h4>
+                        <p>Открыта для учебных, тестовых, пет-проектов и небольших коммерческих задач с вниманием к каждому экрану.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 03. УСЛУГИ (100% ЭКРАНА · РЕДАКЦИОННЫЕ КАРТОЧКИ) -->
+    <section class="services screen-section" id="services">
+        <div class="services-container section-shell">
+            <div class="services-header">
+                <div>
+                    <h2 class="services-title">Услуги</h2>
+                </div>
+                <p class="services-subtitle">
+                    Подбираю формат под задачу: можно собрать концепт с нуля, аккуратно сверстать или обновить текущий экран.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-top-row">
+                        <span class="service-badge">Дизайн</span>
+                    </div>
+                    <h3 class="service-name">Дизайн лендинга и сайта-визитки</h3>
+                    <p class="service-desc">
+                        Проработка структуры блоков, подбор шрифтов и цветовой палитры, отрисовка выразительного интерфейса под задачи проекта.
+                    </p>
+                    <ul class="service-points">
+                        <li>Логика экранов и визуальная иерархия</li>
+                        <li>Типографика, палитра и UI-детали</li>
+                        <li>Подготовка макета к передаче в вёрстку</li>
+                    </ul>
+                    <a href="#contact" data-service="Дизайн лендинга / сайта-визитки" class="service-cta">
+                        Выбрать формат <span>↗</span>
+                    </a>
+                </article>
+
+                <article class="service-card is-featured">
+                    <div class="service-top-row">
+                        <span class="service-badge">Вёрстка</span>
+                    </div>
+                    <h3 class="service-name">Адаптивная вёрстка (HTML / CSS / JS)</h3>
+                    <p class="service-desc">
+                        Перенос макета в чистую адаптивную страницу, которая одинаково аккуратно смотрится на ноутбуке, планшете и смартфоне.
+                    </p>
+                    <ul class="service-points">
+                        <li>Семантичная разметка и чистый CSS</li>
+                        <li>Адаптация под разные разрешения</li>
+                        <li>Плавные анимации и JS-интерактив</li>
+                    </ul>
+                    <a href="#contact" data-service="Адаптивная вёрстка (HTML / CSS / JS)" class="service-cta">
+                        Выбрать формат <span>↗</span>
+                    </a>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-top-row">
+                        <span class="service-badge">Редизайн</span>
+                    </div>
+                    <h3 class="service-name">Редизайн и оформление экранов</h3>
+                    <p class="service-desc">
+                        Освежение внешнего вида существующих страниц, карточек и интерфейсов: улучшение читаемости, отступов и акцентов.
+                    </p>
+                    <ul class="service-points">
+                        <li>Разбор слабых мест текущего вида</li>
+                        <li>Обновление сетки, кнопок и карточек</li>
+                        <li>Единый аккуратный визуальный стиль</li>
+                    </ul>
+                    <a href="#contact" data-service="Редизайн и оформление экранов" class="service-cta">
+                        Выбрать формат <span>↗</span>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 04. МОИ ДОСТИЖЕНИЯ (100% ЭКРАНА) -->
+    <section class="achievements screen-section" id="achievements">
+        <div class="achievements-container section-shell">
+            <div class="achievements-header">
+                <div class="achievements-heading">
+                    <h2 class="achievements-title">Мои достижения</h2>
+                </div>
+            </div>
+
+            <div class="achievement-gallery">
+                <div class="achievement-track" id="achievementTrack">
+                    <article class="achievement-card">
+                        <div class="achievement-visual visual-portfolio">
+                            <img src="01_first_projects.png" alt="Мой первый сайт — персональное портфолио" class="achievement-image" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-meta">WEB DESIGN · 2026</span>
+                            <h3>Мой первый сайт</h3>
+                            <p>Персональное портфолио веб-дизайнера.</p>
+                            <button class="achievement-open"
+                                data-title="Мой первый сайт"
+                                data-category="WEB DESIGN"
+                                data-description="Разработка персонального сайта-портфолио. Работа над композицией, типографикой, цветовой палитрой и адаптивностью."
+                                data-skills="HTML,CSS,Адаптивность,Дизайн">
+                                Подробнее ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="achievement-card">
+                        <div class="achievement-visual visual-ecopoint">
+                            <img src="02_design_tools.png" alt="EcoPoint — интерактивная карта экологических пунктов" class="achievement-image" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-meta">WEB PROJECT · 2026</span>
+                            <h3>EcoPoint</h3>
+                            <p>Интерактивная карта экологических пунктов.</p>
+                            <button class="achievement-open"
+                                data-title="EcoPoint"
+                                data-category="WEB PROJECT"
+                                data-description="Разработка проекта экологической карты Минска. Пользователь может находить пункты приёма вторсырья, просматривать информацию о них и строить маршруты."
+                                data-skills="HTML,CSS,JavaScript,Карты,UX/UI">
+                                Подробнее ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="achievement-card">
+                        <div class="achievement-visual visual-responsive">
+                            <img src="03_responsive_design.png" alt="Адаптивный дизайн для разных устройств" class="achievement-image" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-meta">ADAPTIVE DESIGN</span>
+                            <h3>Адаптивный дизайн</h3>
+                            <p>Интерфейсы для разных устройств.</p>
+                            <button class="achievement-open"
+                                data-title="Адаптивный дизайн"
+                                data-category="RESPONSIVE DESIGN"
+                                data-description="Создание страниц, которые корректно отображаются на компьютерах, планшетах и смартфонах."
+                                data-skills="CSS,Flexbox,Grid,Media Queries">
+                                Подробнее ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="achievement-card">
+                        <div class="achievement-visual visual-code">
+                            <img src="04_growth.png" alt="Изучение HTML и CSS" class="achievement-image" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-meta">DEVELOPMENT</span>
+                            <h3>HTML &amp; CSS</h3>
+                            <p>Создание структуры и стиля веб-страниц.</p>
+                            <button class="achievement-open"
+                                data-title="HTML & CSS"
+                                data-category="DEVELOPMENT"
+                                data-description="Работа с HTML-разметкой и CSS-стилями: создание блоков, оформление элементов, позиционирование и визуальная композиция."
+                                data-skills="HTML5,CSS3,Flexbox,Grid">
+                                Подробнее ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="achievement-card">
+                        <div class="achievement-visual visual-javascript">
+                            <img src="05_creativity.png" alt="JavaScript — интерактивные элементы и анимации" class="achievement-image" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-meta">INTERACTIVE DESIGN</span>
+                            <h3>JavaScript</h3>
+                            <p>Анимации и интерактивные элементы.</p>
+                            <button class="achievement-open"
+                                data-title="JavaScript"
+                                data-category="INTERACTIVE DESIGN"
+                                data-description="Использование JavaScript для создания интерактивных элементов: слайдеров, модальных окон, динамических эффектов и обработки действий пользователя."
+                                data-skills="JavaScript,DOM,Events,Animations">
+                                Подробнее ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="achievement-card">
+                        <div class="achievement-visual visual-uiux">
+                            <img src="06_attention_to_detail.png" alt="UI/UX-дизайн — удобство и эстетика интерфейсов" class="achievement-image" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-meta">UI / UX DESIGN</span>
+                            <h3>UI/UX-дизайн</h3>
+                            <p>Удобство, логика и эстетика интерфейсов.</p>
+                            <button class="achievement-open"
+                                data-title="UI/UX-дизайн"
+                                data-category="INTERFACE DESIGN"
+                                data-description="Продумывание структуры интерфейса, расположения элементов, визуальной иерархии и удобства взаимодействия пользователя с сайтом."
+                                data-skills="UI,UX,Композиция,Прототипирование">
+                                Подробнее ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="achievement-card">
+                        <div class="achievement-visual visual-colors">
+                            <img src="07_learning.png" alt="Работа с цветом, палитрами и типографикой" class="achievement-image" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-meta">VISUAL STYLE</span>
+                            <h3>Работа с цветом</h3>
+                            <p>Палитры, шрифты и визуальные сочетания.</p>
+                            <button class="achievement-open"
+                                data-title="Работа с цветом"
+                                data-category="VISUAL STYLE"
+                                data-description="Подбор цветовых палитр, сочетаний шрифтов и визуальных акцентов для создания целостного стиля веб-проектов."
+                                data-skills="Цвет,Типографика,Стилизация,Композиция">
+                                Подробнее ↗
+                            </button>
+                        </div>
+                    </article>
+
+                    <article class="achievement-card">
+                        <div class="achievement-visual visual-creative">
+                            <img src="08_ready_for_projects.png" alt="Креативные концепции и визуальные решения" class="achievement-image" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+                        </div>
+                        <div class="achievement-info">
+                            <span class="achievement-meta">CREATIVE CONCEPTS</span>
+                            <h3>Креативные концепции</h3>
+                            <p>Необычные идеи и визуальные решения.</p>
+                            <button class="achievement-open"
+                                data-title="Креативные концепции"
+                                data-category="CREATIVE DESIGN"
+                                data-description="Эксперименты с композицией, декоративными элементами, типографикой и анимацией для создания запоминающегося дизайна."
+                                data-skills="Креативность,Анимация,Типографика,Дизайн">
+                                Подробнее ↗
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="achievement-controls">
+                <div class="achievement-note">
+                    <span class="note-dot"></span>
+                    КАЖДЫЙ ПРОЕКТ — НОВЫЙ ОПЫТ
+                </div>
+
+                <div class="achievement-navigation">
+                    <span class="gallery-progress" id="galleryProgress">01 / 08</span>
+                    <button class="gallery-arrow" id="galleryPrev" aria-label="Предыдущая карточка">←</button>
+                    <button class="gallery-arrow gallery-arrow-next" id="galleryNext" aria-label="Следующая карточка">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ВСПЛЫВАЮЩЕЕ ОКНО ДОСТИЖЕНИЙ -->
+    <div class="achievement-modal" id="achievementModal" aria-hidden="true">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" id="modalClose" aria-label="Закрыть">×</button>
+            <span class="modal-overline" id="modalCategory">PROJECT DETAILS</span>
+            <h2 id="modalTitle">Название проекта</h2>
+            <div class="modal-divider"></div>
+            <p class="modal-description" id="modalDescription"></p>
+            <div class="modal-skills-title">ИСПОЛЬЗОВАННЫЕ ТЕХНОЛОГИИ</div>
+            <div class="modal-skills" id="modalSkills"></div>
+            <div class="modal-bottom">
+                <span>ALINA · CREATIVE PORTFOLIO</span>
+                <span>2026</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ОБЩЕЕ ОКНО ДЛЯ ИНТЕРАКТИВНЫХ ИГР -->
+    <div class="game-modal" id="gameModal" aria-hidden="true">
+        <div class="game-modal__backdrop" data-close-game></div>
+        <section class="game-window" role="dialog" aria-modal="true" aria-labelledby="gameTitle">
+            <header class="game-window__header">
+                <div>
+                    <span class="game-window__overline" id="gameOverline">INTERACTIVE PROJECT</span>
+                    <h2 id="gameTitle">Game</h2>
+                </div>
+                <button class="game-close" type="button" data-close-game aria-label="Закрыть игру">×</button>
+            </header>
+            <div class="game-window__content" id="gameContent"></div>
+        </section>
+    </div>
+<!-- 03. ТЕХНОЛОГИИ (100% ЭКРАНА · CSS GRID) -->
+<!-- 03. ТЕХНОЛОГИИ (100% ЭКРАНА · CSS GRID) --> <section class="technologies screen-section" id="technologies">
+        <div class="tech-container section-shell">
+            <header class="tech-header">
+                <div>
+                    <h2 class="tech-title">Технологии, которыми я владею</h2>
+                </div>
+            </header>
+            <div class="tech-grid">
+                <article class="tech-card" tabindex="0" aria-label="HTML5">
+                    <div class="tech-card-inner">
+                        <div class="tech-card-front">
+                            <img src="tech-html.png" alt="HTML5">
+                        </div>
+                        <div class="tech-card-back">
+                            <h3 class="tech-name">HTML5</h3>
+                            <p class="tech-desc">Собираю каркас страницы из семантических тегов: header, nav, section, footer. Слежу, чтобы структура читалась и человеком, и поисковиком.</p>
+                            <div class="tech-skills">
+                                <span>Семантика</span><span>Доступность</span><span>Адаптивность</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tech-card" tabindex="0" aria-label="CSS3">
+                    <div class="tech-card-inner">
+                        <div class="tech-card-front">
+                            <img src="tech-css.png" alt="CSS3">
+                        </div>
+                        <div class="tech-card-back">
+                            <h3 class="tech-name">CSS3</h3>
+                            <p class="tech-desc">Оформляю карточки, сетки и состояния: отступы, типографика, hover-эффекты, плавные переходы. Люблю, когда у экрана есть настроение.</p>
+                            <div class="tech-skills">
+                                <span>Flexbox</span><span>Grid</span><span>Анимации</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tech-card" tabindex="0" aria-label="JavaScript">
+                    <div class="tech-card-inner">
+                        <div class="tech-card-front">
+                            <img src="tech-js.png" alt="JavaScript">
+                        </div>
+                        <div class="tech-card-back">
+                            <h3 class="tech-name">JavaScript</h3>
+                            <p class="tech-desc">Оживляю страницу: модальные окна, слайдеры, счётчики прогресса и простые игры. Пишу понятный код без лишнего.</p>
+                            <div class="tech-skills">
+                                <span>DOM</span><span>Events</span><span>Модалки</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tech-card" tabindex="0" aria-label="Figma / UI-UX">
+                    <div class="tech-card-inner">
+                        <div class="tech-card-front">
+                            <img src="tech-figma.png" alt="Figma / UI-UX">
+                        </div>
+                        <div class="tech-card-back">
+                            <h3 class="tech-name">Figma / UI-UX</h3>
+                            <p class="tech-desc">Сначала структура и логика экранов, потом цвет и шрифты. Продумываю иерархию, ритм отступов и удобство.</p>
+                            <div class="tech-skills">
+                                <span>Прототипы</span><span>Иерархия</span><span>UX</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tech-card" tabindex="0" aria-label="Адаптивная вёрстка">
+                    <div class="tech-card-inner">
+                        <div class="tech-card-front">
+                            <img src="tech-responsive.png" alt="Адаптив">
+                        </div>
+                        <div class="tech-card-back">
+                            <h3 class="tech-name">Адаптивная вёрстка</h3>
+                            <p class="tech-desc">Flexbox и Grid: интерфейс аккуратно смотрится на ноутбуке, планшете и смартфоне. Медиазапросы под ширину экрана.</p>
+                            <div class="tech-skills">
+                                <span>Flexbox</span><span>Grid</span><span>Media Queries</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tech-card" tabindex="0" aria-label="Git & GitHub">
+                    <div class="tech-card-inner">
+                        <div class="tech-card-front">
+                            <img src="tech-git.png" alt="Git & GitHub">
+                        </div>
+                        <div class="tech-card-back">
+                            <h3 class="tech-name">Git &amp; GitHub</h3>
+                            <p class="tech-desc">Храню версии в репозитории и выкладываю сайт на GitHub Pages. Проект не теряется и его легко показать.</p>
+                            <div class="tech-skills">
+                                <span>Git</span><span>Pages</span><span>Коммиты</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 05. СЕКЦИЯ ИГР (100% ЭКРАНА) -->
+    <section class="achievements tech-section cinema-section screen-section" id="work">
+        <div class="achievements__container section-shell">
+            <header class="achievements__header reveal-section">
+                <div class="cinema-header-row">
+                    <div>
+                        <h2 class="achievements__title">Мои интерактивные проекты</h2>
+                    </div>
+                    <div class="cinema-header-right">
+                        
+                    </div>
+                </div>
+            </header>
+
+            <div class="cinema-slider" id="cinemaSlider">
+                <div class="cinema-stage">
+                    <!-- 01. CAT MAZE -->
+                    <article class="cinema-slide is-active" data-open-game="cat" data-slide="0" data-avatar="img/cat-maze-avatar.jpeg" data-caption="01 · CAT MAZE">
+                        <img class="cinema-slide__image" src="cat-maze-avatar.jpeg" alt="Cat Maze — котёнок в лабиринте">
+                        <div class="cinema-slide__overlay"></div>
+                        <div class="cinema-slide__content">
+                            <div class="cinema-slide__top">
+                                <span class="cinema-slide__category">01 / CSS GAME</span>
+                                <span class="cinema-slide__year">INTERACTIVE PROJECT</span>
+                            </div>
+                            <div class="cinema-slide__info">
+                                <span class="cinema-slide__eyebrow">A LITTLE CSS ADVENTURE</span>
+                                <h3>Cat Maze</h3>
+                                <p>Маленький котёнок, запутанный лабиринт и твои CSS-команды. Сможешь найти выход?</p>
+                                <button class="cinema-play" type="button">
+                                    <span class="cinema-play__icon">↗</span>
+                                    <span>PLAY PROJECT</span>
+                                </button>
+                            </div>
+                            <span class="cinema-slide__giant-number">01</span>
+                        </div>
+                    </article>
+
+                    <!-- 02. CHRISTMAS TREE STUDIO -->
+                    <article class="cinema-slide" data-open-game="room" data-slide="1" data-avatar="img/christmas-tree-studio-avatar.jpeg" data-caption="02 · CHRISTMAS STUDIO">
+                        <img class="cinema-slide__image" src="christmas-tree-studio-avatar.jpeg" alt="Christmas Tree Studio">
+                        <div class="cinema-slide__overlay"></div>
+                        <div class="cinema-slide__content">
+                            <div class="cinema-slide__top">
+                                <span class="cinema-slide__category">02 / CREATIVE STUDIO</span>
+                                <span class="cinema-slide__year">INTERACTIVE PROJECT</span>
+                            </div>
+                            <div class="cinema-slide__info">
+                                <span class="cinema-slide__eyebrow">CREATE YOUR OWN MAGIC</span>
+                                <h3>Christmas Tree Studio</h3>
+                                <p>Твоя собственная новогодняя мастерская: выбирай украшения, экспериментируй со стилем и создавай праздничную атмосферу.</p>
+                                <button class="cinema-play" type="button">
+                                    <span class="cinema-play__icon">↗</span>
+                                    <span>PLAY PROJECT</span>
+                                </button>
+                            </div>
+                            <span class="cinema-slide__giant-number">02</span>
+                        </div>
+                    </article>
+
+                    <!-- 03. THE ODD TINT -->
+                    <article class="cinema-slide" data-open-game="rhythm" data-slide="2" data-avatar="img/rhythm-rush-avatar.webp" data-caption="03 · THE ODD TINT">
+                        <img class="cinema-slide__image" src="rhythm-rush-avatar.jpeg" alt="The Odd Tint">
+                        <div class="cinema-slide__overlay"></div>
+                        <div class="cinema-slide__content">
+                            <div class="cinema-slide__top">
+                                <span class="cinema-slide__category">03 / COLOR CHALLENGE</span>
+                                <span class="cinema-slide__year">INTERACTIVE PROJECT</span>
+                            </div>
+                            <div class="cinema-slide__info">
+                                <span class="cinema-slide__eyebrow">TEST YOUR DESIGNER EYE</span>
+                                <h3>The Odd Tint</h3>
+                                <p>Проверь дизайнерский глаз: находи плитку с едва заметным отличием оттенка на скорость и ставь рекорд.</p>
+                                <button class="cinema-play" type="button">
+                                    <span class="cinema-play__icon">↗</span>
+                                    <span>PLAY PROJECT</span>
+                                </button>
+                            </div>
+                            <span class="cinema-slide__giant-number">03</span>
+                        </div>
+                    </article>
+
+                    <!-- 04. TINY DETECTIVE -->
+                    <article class="cinema-slide" data-open-game="detective" data-slide="3" data-avatar="img/tiny-detective-avatar.webp" data-caption="04 · TINY DETECTIVE">
+                        <img class="cinema-slide__image" src="tiny-detective-avatar.jpeg" alt="Tiny Detective">
+                        <div class="cinema-slide__overlay"></div>
+                        <div class="cinema-slide__content">
+                            <div class="cinema-slide__top">
+                                <span class="cinema-slide__category">04 / PUZZLE GAME</span>
+                                <span class="cinema-slide__year">INTERACTIVE PROJECT</span>
+                            </div>
+                            <div class="cinema-slide__info">
+                                <span class="cinema-slide__eyebrow">EVERY DETAIL MATTERS</span>
+                                <h3>Tiny Detective</h3>
+                                <p>Стань маленьким детективом: ищи спрятанные предметы, замечай детали и раскрывай тайны.</p>
+                                <button class="cinema-play" type="button">
+                                    <span class="cinema-play__icon">↗</span>
+                                    <span>PLAY PROJECT</span>
+                                </button>
+                            </div>
+                            <span class="cinema-slide__giant-number">04</span>
+                        </div>
+                    </article>
+<div class="cinema-arrows">
+                        <button class="cinema-arrow cinema-prev" type="button" aria-label="Предыдущий проект">←</button>
+                        <button class="cinema-arrow cinema-next" type="button" aria-label="Следующий проект">→</button>
+                    </div>
+                </div>
+
+                <!-- Боковая навигация -->
+                <aside class="cinema-navigation">
+                    <div class="cinema-navigation__heading">
+                        <span>SELECT PROJECT</span>
+                        <span>04 WORKS</span>
+                    </div>
+
+                    <button class="cinema-nav-item is-active" type="button" data-slide-to="0">
+                        <span class="cinema-nav-item__number">01</span>
+                        <span class="cinema-nav-item__text">
+                            <strong>Cat Maze</strong>
+                            <small>CSS GAME</small>
+                        </span>
+                        <span class="cinema-nav-item__arrow">↗</span>
+                    </button>
+
+                    <button class="cinema-nav-item" type="button" data-slide-to="1">
+                        <span class="cinema-nav-item__number">02</span>
+                        <span class="cinema-nav-item__text">
+                            <strong>Christmas Tree</strong>
+                            <small>CREATIVE STUDIO</small>
+                        </span>
+                        <span class="cinema-nav-item__arrow">↗</span>
+                    </button>
+
+                    <button class="cinema-nav-item" type="button" data-slide-to="2">
+                        <span class="cinema-nav-item__number">03</span>
+                        <span class="cinema-nav-item__text">
+                            <strong>The Odd Tint</strong>
+                            <small>COLOR CHALLENGE</small>
+                        </span>
+                        <span class="cinema-nav-item__arrow">↗</span>
+                    </button>
+
+                    <button class="cinema-nav-item" type="button" data-slide-to="3">
+                        <span class="cinema-nav-item__number">04</span>
+                        <span class="cinema-nav-item__text">
+                            <strong>Tiny Detective</strong>
+                            <small>PUZZLE GAME</small>
+                        </span>
+                        <span class="cinema-nav-item__arrow">↗</span>
+                    </button>
+<div class="cinema-navigation__bottom">
+                        <span>DESIGNED &amp; DEVELOPED</span>
+                        <span>BY ALINA ✳</span>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="cinema-footer">
+                <div class="cinema-counter">
+                    <span class="cinema-counter__current" id="cinemaCurrent">01</span>
+                    <span class="cinema-counter__divider">/</span>
+                    <span>04</span>
+                </div>
+                <div class="cinema-progress">
+                    <div class="cinema-progress__fill" id="cinemaProgress"></div>
+                </div>
+                <span class="cinema-footer__hint">EXPLORE MY PROJECTS</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 06. ФОРМА ЗАЯВКИ (100% ЭКРАНА) -->
+    <section class="contact-section screen-section" id="contact">
+        <div class="contact-container section-shell">
+            <div class="contact-info">
+                <h2 class="contact-title">Оставить заявку</h2>
+                <p class="contact-lead">
+                    Опишите задачу в двух словах: что нужно сделать, есть ли референсы и примерные сроки.
+                    Отвечу в ближайшее время и подскажу, как лучше реализовать идею.
+                </p>
+
+                <div class="contact-perks">
+                    <div class="contact-perk">
+                        <strong>Без сложных брифов</strong>
+                        <span>Достаточно ссылки на пример, идеи или короткого описания своими словами.</span>
+                    </div>
+                    <div class="contact-perk">
+                        <strong>Быстрая связь напрямую</strong>
+                        <span>Можно отправить заявку в Telegram в один клик или оставить контакт здесь.</span>
+                    </div>
+                </div>
+
+                <div class="contact-direct-links">
+                    <a href="https://t.me/Alinkktix" target="_blank" rel="noopener">Telegram: @Alinkktix ↗</a>
+                    <a href="mailto:alinkktix27@gmail.com">alinkktix27@gmail.com ↗</a>
+                </div>
+            </div>
+
+            <form class="contact-form" id="projectRequestForm" novalidate>
+                <div class="form-row-2">
+                    <div class="form-field">
+                        <label for="clientName">Как вас зовут</label>
+                        <input type="text" id="clientName" name="name" placeholder="Например, Анна" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="clientContact">Telegram / почта / ссылка</label>
+                        <input type="text" id="clientContact" name="contact" placeholder="@username или почта" required>
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="serviceType">Что нужно сделать</label>
+                    <select id="serviceType" name="service">
+                        <option value="Дизайн лендинга / сайта-визитки">Дизайн лендинга / сайта-визитки</option>
+                        <option value="Адаптивная вёрстка (HTML / CSS / JS)">Адаптивная вёрстка (HTML / CSS / JS)</option>
+                        <option value="Редизайн и оформление экранов">Редизайн и оформление экранов</option>
+                        <option value="Другая задача / обсудить идею">Другая задача / обсудить идею</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="projectDetails">Коротко о задаче и сроках</label>
+                    <textarea id="projectDetails" name="details" rows="4" placeholder="Расскажите о проекте, скиньте референсы или напишите, к какой дате нужен результат..." required></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                    <button type="button" class="btn btn-secondary" id="sendViaTgBtn">Отправить в Telegram ↗</button>
+                </div>
+
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+
+        <div class="feedback-wrap section-shell">
+            <div class="feedback-heading">
+                <h3 class="feedback-title">Поделитесь впечатлением</h3>
+                <p>Расскажите, что вам понравилось на сайте и что можно улучшить. Ваш отзыв поможет сделать портфолио лучше.</p>
+            </div>
+            <form class="feedback-form" id="feedbackForm"
+                  action="https://getform.io/f/ВАШУНИКАЛЬНУЮ_ССЫЛКУ" method="POST">
+                <div class="form-row-2">
+                    <div class="form-field">
+                        <label for="feedbackName">Ваше имя</label>
+                        <input type="text" id="feedbackName" name="name" placeholder="Как к вам обращаться" required maxlength="80">
+                    </div>
+                    <div class="form-field">
+                        <label for="feedbackRating">Оценка сайта</label>
+                        <select id="feedbackRating" name="rating" required>
+                            <option value="" disabled selected>Выберите оценку</option>
+                            <option value="5 — Отлично">5 — Отлично</option>
+                            <option value="4 — Хорошо">4 — Хорошо</option>
+                            <option value="3 — Нормально">3 — Нормально</option>
+                            <option value="2 — Есть что улучшить">2 — Есть что улучшить</option>
+                            <option value="1 — Не понравилось">1 — Не понравилось</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label for="feedbackText">Ваш отзыв</label>
+                    <textarea id="feedbackText" name="message" rows="4" placeholder="Напишите пару предложений о сайте..." required minlength="5" maxlength="1500"></textarea>
+                </div>
+                <input type="text" name="_gotcha" class="feedback-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <input type="hidden" name="source" value="Портфолио Алины">
+                <div class="form-actions">
+                    <button class="btn btn-primary" type="submit" id="feedbackSubmit">Отправить отзыв</button>
+                </div>
+                <p class="form-status" id="feedbackStatus" role="status" aria-live="polite"></p>
+                <p class="feedback-note">Не указывайте в отзыве личные или конфиденциальные данные.</p>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
